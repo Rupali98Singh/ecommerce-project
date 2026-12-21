@@ -1,0 +1,1 @@
+npm install express mongoose cors dotenv google-auth-library cloudinary multer nodemailer jsonwebtoken bcryptjs
